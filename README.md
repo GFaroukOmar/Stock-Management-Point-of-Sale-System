@@ -1,83 +1,76 @@
-# 🏪 Commercial Stock Management & Point-of-Sale System
+# Stock Management & Point-of-Sale System
 
-### An independently engineered commercial application, deployed in real businesses and actively maintained.
+# 🌐 [VISIT THE PROJECT PORTFOLIO WEBSITE](YOUR_PORTFOLIO_PROJECT_URL)
 
-<p align="center">
+**Explore the full project, architecture, technical decisions, diagrams, and 1:30-minute demonstration video on my portfolio website.**
 
-**Electron · React · TypeScript · Express · TypeORM · SQLite**
-
-</p>
+**GitHub Repository:** [Stock Management & Point-of-Sale System](https://github.com/GFaroukOmar/Stock-Management-Point-of-Sale-System)
 
 ---
 
-## 🚀 Overview
+## Overview
 
-A complete stock management and point-of-sale application designed and developed independently, from initial requirements analysis to production deployment and ongoing maintenance.
+A commercial desktop stock management and Point-of-Sale (POS) application designed for real-world business operations.
 
-The application addresses real-world retail requirements, including batch-based inventory, expiration tracking, variable-unit sales, customer credit management, fiscal documentation, business intelligence and offline license activation.
+Developed independently from requirements analysis and architecture design to implementation, deployment, and production maintenance. The application has been sold and is currently used in real shops.
 
-**The application has been commercially deployed in several shops and continues to be maintained through updates, customer feedback and database migrations.**
+## Screenshots
 
-## 🖥️ Application Preview
+### Point of Sale
+![POS Screenshot](screenshots/pos.png)
 
-<!-- Replace with your actual application screenshot -->
+### Inventory Management
+![Inventory Screenshot](screenshots/inventory.png)
 
-![Application Screenshot](screenshots/dashboard.png)
+### Business Intelligence Dashboard
+![Analytics Screenshot](screenshots/analytics.png)
 
-## ⚙️ Technical Highlights
+## Technical Stack
 
-- **Architecture:** MVC, client-server architecture and layered services.
-- **Desktop:** Electron with React and TypeScript.
-- **Backend:** Node.js and Express.
-- **Database:** SQLite with TypeORM, relational modelling, transactions and migrations.
-- **Security:** Context isolation, controlled IPC, role-based access and bcrypt.
-- **Licensing:** Offline RSA digital signatures and machine-bound activation.
-- **Inventory:** Batch-level stock, expiration tracking and historical purchase-cost snapshots.
-- **Analytics:** Data marts, sales analysis, inventory movements and profitability reporting.
-- **Hardware:** Configurable receipt and invoice printing, barcode scanner integration.
+- **Desktop:** Electron
+- **Frontend:** React, TypeScript
+- **Backend:** Node.js, Express
+- **Database:** SQLite, TypeORM
+- **Security:** bcrypt, RSA digital signatures
+- **Architecture:** MVC, client-server, service layer
+- **Communication:** Electron IPC, preload APIs, web services
 
-## 🏗️ Engineering & Design
+## Technical Highlights
 
-The project involved the complete software engineering lifecycle:
+- Secure Electron architecture with context isolation and disabled Node integration in the renderer.
+- Typed and validated IPC communication between the renderer and main process.
+- Relational database design with transactions, indexing, constraints, migrations, and audit logging.
+- Offline license activation using RSA digital signatures and machine fingerprinting.
+- Role-based authentication for administrators, managers, and cashiers.
+- Inventory batch tracking with expiry dates and purchase costs.
+- Business intelligence and analytical reporting based on operational data.
+- Configurable receipt and invoice printing, barcode scanner support, and LAN API integration.
 
-1. Requirements analysis and business specification.
-2. UML modelling and system architecture.
-3. Database design and implementation.
-4. Application development and testing.
-5. Windows packaging and commercial deployment.
-6. Maintenance, customer feedback and data migrations.
+## Main Features
 
-I was responsible for the entire project as its sole developer and product owner.
+- Point-of-sale operations, barcode scanning, discounts, and split payments.
+- Inventory and batch management.
+- Customer management and credit tracking.
+- Sales returns linked to original transactions.
+- Invoicing with local fiscal information.
+- Sales, profitability, and inventory analytics.
+- Audit logging and stock movement tracking.
 
-## 🎬 Full Project Presentation
+## Engineering & Production
 
-The complete project presentation, including:
+I was the sole developer and product owner, responsible for the complete development lifecycle:
 
-- Application demonstration.
-- System architecture.
-- Database and UML diagrams.
-- Design patterns.
-- Licensing and security.
-- Engineering challenges.
-- Production deployment and maintenance.
+- Requirements analysis and system design.
+- Database and application architecture.
+- Implementation and testing.
+- Deployment and installation.
+- Staff training and user feedback.
+- Production maintenance, updates, and database migrations.
 
-**👉 https://**
+## Proprietary Software
 
-## 📌 Project Status
+This repository serves as a public project overview and portfolio reference.
 
-**Commercially deployed · Actively maintained**
+The commercial application's source code, production builds, database, and license-signing tools are proprietary and are not included in this repository.
 
-The application is used by real businesses and continues to receive updates and maintenance.
-
-## 🔒 Proprietary Software
-
-This repository is a public technical showcase of a proprietary commercial application.
-
-The commercial source code, production builds, license issuer and private signing keys are not publicly distributed.
-
-The repository documents the project's engineering approach and technical capabilities without exposing its commercial implementation.
-
----
-
-**Independent Software Engineer | Full Software Development Lifecycle**
-
+For the complete technical presentation and demonstration, visit the **[Project Portfolio Website](YOUR_PORTFOLIO_PROJECT_URL)**.
